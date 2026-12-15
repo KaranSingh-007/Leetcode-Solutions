@@ -191,6 +191,7 @@ Collection of my LeetCode solutions in Java with clean code and optimized approa
 | [0557-reverse-words-in-a-string-iii](https://github.com/KaranSingh-007/Leetcode-Solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/KaranSingh-007/Leetcode-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/KaranSingh-007/Leetcode-Solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/KaranSingh-007/Leetcode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2351-first-letter-to-appear-twice](https://github.com/KaranSingh-007/Leetcode-Solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/KaranSingh-007/Leetcode-Solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/KaranSingh-007/Leetcode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
